@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Varela+Round&display=swap");
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1
+h2 {
+    font-family: "Times New Roman", cursive;
+    font-weight: bold;
+    color: black;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:active {
+    color: #1b2a8c;
+}
+
+.header-con {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(175, 180, 206);
+}
+
+.links-con {
+    width: 600px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.links {
+    font-family: "Times New Roman", cursive;
+    font-size: 25px;
+    color: rgb(21, 27, 206);
+    margin-left: 8px;
+    margin-right: 8px;
+}
